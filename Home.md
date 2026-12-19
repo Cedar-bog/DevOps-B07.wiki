@@ -10,19 +10,19 @@
 
 ### DRAFT - 生成可构建环境
 
-[Automatic Dockerfile Generation with Large Language Models, ICSE 2026](https://github.com/Cedar-bog/DevOps-B07/main/reference/papers/_ICSE_2026__Dockerfile_auto_generation.pdf)
+Automatic Dockerfile Generation with Large Language Models, ICSE 2026
 
 ### BuildChecker - 全量依赖检测
 
-[Detecting Build Dependency Errors by Dynamic Analysis of Build Execution against Declaration, TSE 2025](https://github.com/Cedar-bog/DevOps-B07/main/reference/papers/_TSE__BuildChecker.pdf)
+Detecting Build Dependency Errors by Dynamic Analysis of Build Execution against Declaration, TSE 2025
 
 ### EChecker - 跨提交增量检测
 
-[Detecting Build Dependency Errors in Incremental Builds, ISSTA 2024](https://github.com/Cedar-bog/DevOps-B07/main/reference/papers/_ISSTA_2024__Detecting_Build_Dependency_Error.pdf)
+Detecting Build Dependency Errors in Incremental Builds, ISSTA 2024
 
 ### MDFixer - 修复缺失依赖
 
-[Automatic Fixing of Missing Dependency Errors, ASE 2025](https://github.com/Cedar-bog/DevOps-B07/main/reference/papers/_ASE_2025__Auto_fix_missing_dependency_errors.pdf)
+Automatic Fixing of Missing Dependency Errors, ASE 2025
 
 ## 课件
 
